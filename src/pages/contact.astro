@@ -3,29 +3,29 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageIntro from '@/components/sections/PageIntro.astro';
 import { company } from '@/config/company';
 
-const subject = encodeURIComponent('Pertanyaan penerbitan gim');
+const subject = encodeURIComponent('Game publishing inquiry');
 ---
 
-<BaseLayout title="Kontak" description="Hubungi PT Veridex Inovasi Digital di Bandung untuk pertanyaan penerbitan gim daring dan kerja sama.">
+<BaseLayout title="Contact" description="Contact PT Veridex Inovasi Digital in Bandung about online game publishing and partnerships.">
   <PageIntro
-    label="Kontak"
-    title="Hubungi Veridex."
-    description="Untuk pertanyaan tentang penerbitan gim daring atau peluang kerja sama, hubungi kami lewat email atau telepon."
+    label="Contact"
+    title="Contact Veridex."
+    description="Reach out by email or phone to discuss game publishing or a potential partnership."
   />
 
   <section class="section" aria-labelledby="contact-title">
     <div class="container contact-grid">
       <div class="contact-card">
-        <h2 id="contact-title">Kontak resmi</h2>
+        <h2 id="contact-title">Contact details</h2>
         <dl class="profile-data">
           <div><dt>Email</dt><dd><a class="email-link" href={`mailto:${company.email}`}>{company.email}</a></dd></div>
-          <div><dt>Telepon</dt><dd><a href={`tel:${company.phoneLink}`}>{company.phone}</a></dd></div>
+          <div><dt>Phone</dt><dd><a href={`tel:${company.phoneLink}`}>{company.phone}</a></dd></div>
         </dl>
-        <a class="button" href={`mailto:${company.email}?subject=${subject}`}>Tulis email <span aria-hidden="true">↗</span></a>
+        <a class="button" href={`mailto:${company.email}?subject=${subject}`}>Write an email <span aria-hidden="true">↗</span></a>
       </div>
       <div class="contact-card location-card">
         <span class="location-pin" aria-hidden="true"></span>
-        <h2>Domisili perusahaan</h2>
+        <h2>Company location</h2>
         <p>{company.legalName}<br />{company.district}<br />{company.region}</p>
       </div>
     </div>

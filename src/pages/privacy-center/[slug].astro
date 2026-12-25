@@ -1,0 +1,27 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/sections/PageIntro.astro';
+import { appPrivacyPolicies } from '@/data/app-privacy-policies';
+
+export const getStaticPaths = (() => appPrivacyPolicies.map((policy) => ({
+  params: { slug: policy.slug },
+  props: { policy },
+}))) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { policy } = Astro.props;
+const { appName, description, effectiveDate, Content } = policy;
+const title = `${appName} Privacy Policy`;
+const formattedDate = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' })
+  .format(new Date(effectiveDate));
+---
+
+<BaseLayout title={title} description={description}>
+  <PageIntro label="App privacy" title={title} description={description} />
+  <article class="container policy-content">
+    <p class="policy-date">Effective <time datetime={effectiveDate}>{formattedDate}</time></p>
+    <Content />
+    <a class="text-link" href="/privacy-center/">All privacy policies <span aria-hidden="true">↗</span></a>
+  </article>
+</BaseLayout>

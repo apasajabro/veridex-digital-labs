@@ -1,0 +1,38 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/sections/PageIntro.astro';
+import { appPrivacyPolicies } from '@/data/app-privacy-policies';
+---
+
+<BaseLayout title="Privacy Policy Center" description="Find privacy policies for the Veridex website, apps, and games.">
+  <PageIntro
+    label="Privacy"
+    title="Privacy Policy Center"
+    description="Find the privacy policy for the Veridex website, app, or game you use."
+  />
+
+  <div class="container privacy-directory">
+    <section class="contact-card" aria-labelledby="website-policy">
+      <h2 id="website-policy">Website</h2>
+      <p class="directory-copy">Read how we handle information when you visit veridexdigital.my.id or contact Veridex.</p>
+      <a class="text-link" href="/privacy-policy/">Website Privacy Policy <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="contact-card" aria-labelledby="app-policies">
+      <h2 id="app-policies">Apps and games</h2>
+      {appPrivacyPolicies.length > 0
+        ? (
+          <ul class="app-policy-list">
+            {appPrivacyPolicies.map(({ appName, description, href }) => (
+              <li>
+                <a class="text-link" href={href}>{appName} Privacy Policy <span aria-hidden="true">↗</span></a>
+                <p>{description}</p>
+              </li>
+            ))}
+          </ul>
+        )
+        : <p class="directory-copy">App and game privacy policies will appear here when they are published.</p>
+      }
+    </section>
+  </div>
+</BaseLayout>

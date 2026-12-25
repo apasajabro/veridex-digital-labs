@@ -10,7 +10,7 @@ import { company, navigation } from '@/config/company';
         <Brand />
         <p>{company.legalName}<br />{company.location}</p>
       </div>
-      <nav aria-label="Navigasi footer">
+      <nav aria-label="Footer navigation">
         {navigation.map(({ label, href }) => <a href={href}>{label}</a>)}
       </nav>
       <div>
@@ -18,6 +18,12 @@ import { company, navigation } from '@/config/company';
         <a class="email-link" href={`mailto:${company.email}`}>{company.email}</a>
       </div>
     </div>
-    <p class="footer-bottom">© {new Date().getFullYear()} {company.legalName}</p>
+    <div class="footer-bottom">
+      <p>© {new Date().getFullYear()} {company.legalName}</p>
+      <nav aria-label="Privacy navigation">
+        <a href="/privacy-policy/">Website Privacy Policy</a>
+        <a href="/privacy-center/">Privacy Policy Center</a>
+      </nav>
+    </div>
   </div>
 </footer>

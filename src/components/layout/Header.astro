@@ -8,7 +8,7 @@ const pathname = Astro.url.pathname.replace(/\/?$/, '/');
 <header class="topbar">
   <div class="container header-row">
     <Brand />
-    <nav class="desktop-nav" aria-label="Navigasi utama">
+    <nav class="desktop-nav" aria-label="Main navigation">
       {navigation.map(({ label, href }) => (
         <a class:list={[href === '/contact/' && 'nav-contact']} href={href} aria-current={pathname === href ? 'page' : undefined}>
           {label}{href === '/contact/' && <span aria-hidden="true">↗</span>}
@@ -17,7 +17,7 @@ const pathname = Astro.url.pathname.replace(/\/?$/, '/');
     </nav>
     <details class="mobile-nav">
       <summary><span>Menu</span><span class="menu-icon" aria-hidden="true"></span></summary>
-      <nav aria-label="Navigasi utama">
+      <nav aria-label="Main navigation">
         {navigation.map(({ label, href }) => (
           <a href={href} aria-current={pathname === href ? 'page' : undefined}>
             {label}<span aria-hidden="true">↗</span>

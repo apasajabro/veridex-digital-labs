@@ -1,23 +1,25 @@
-# Wireframe Veridex
+# Veridex wireframe
 
-## Beranda
+## Home page
 
-| Urutan | Desktop | Mobile |
+| Order | Desktop | Mobile |
 | --- | --- | --- |
-| Header | Identitas Veridex, navigasi utama, tombol Kontak | Identitas Veridex dan tombol Menu |
-| Hero | Judul, deskripsi, dan dua CTA di kiri. Ilustrasi editorial mengisi sisi kanan dari tepi layar | Judul dan CTA tampil sebelum ilustrasi |
-| Identitas singkat | Lokasi dan bidang usaha dalam satu baris | Lokasi dan bidang usaha mengalir sesuai lebar layar |
-| Fokus penerbitan | Pengantar dan dua bagian tentang persiapan rilis serta distribusi | Pengantar diikuti tiap bagian secara vertikal |
-| Profil perusahaan | Pengenalan PT Veridex Inovasi Digital dan tautan ke halaman Tentang | Teks dan tautan mengikuti urutan baca yang sama |
-| Kontak dan footer | Ajakan kerja sama, navigasi, dan email resmi | CTA dan tautan footer ditumpuk |
+| Header | Veridex identity, main navigation, and Contact link | Veridex identity and Menu button |
+| Hero | Headline, description, and two links on the left with editorial artwork on the right | Headline and links appear before the artwork |
+| Company details | Location and business activity in one row | Details wrap with the available width |
+| Publishing focus | Introduction and two cards for release preparation and digital distribution | Introduction followed by stacked cards |
+| Company profile | Introduction to PT Veridex Inovasi Digital and a link to About | Copy and link follow the same reading order |
+| Contact and footer | Partnership invitation, navigation, email, and privacy links | Contact action and footer links stack as needed |
 
-## Navigasi mobile
+## Mobile navigation
 
-Tombol **Menu** membuka panel di bawah header dalam alur halaman. Urutan tautan adalah Beranda, Tentang, Penerbitan Gim, dan Kontak. Halaman aktif terlihat di panel dan diumumkan ke pembaca layar. Panel dapat ditutup lewat tombol yang sama atau Escape. Tautan tetap bisa dipakai saat JavaScript dinonaktifkan.
+**Menu** expands a panel below the header. The links are Home, About, Publishing, and Contact. The current page is identified visually and announced by screen readers. The same button or Escape closes the panel. The links remain available with JavaScript disabled.
 
-## Halaman lain
+## Other pages
 
-- **Tentang** mengenalkan perusahaan, domisili, dan bidang usaha.
-- **Penerbitan Gim** menjelaskan fokus persiapan rilis dan distribusi.
-- **Kontak** menyediakan tautan email dan telepon resmi.
-- URL perusahaan lama diarahkan ke halaman terkait. Dokumen aplikasi Nova tetap dirujuk ke domain Nova.
+- **About** introduces the company, its location, and business activity.
+- **Game Publishing** explains release preparation and digital distribution.
+- **Contact** provides the official email address and phone number.
+- **Website Privacy Policy** explains the data practices of the company website.
+- **Privacy Policy Center** lists privacy policies for individual apps and games as they are published.
+- Former company URLs redirect to related Veridex pages. Legacy Nova app policies retain their individual redirects to Nova.

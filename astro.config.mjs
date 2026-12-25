@@ -4,8 +4,6 @@ import sitemap from '@astrojs/sitemap';
 const site = process.env.VERIDEX_SITE_URL;
 const legacyOrigin = 'https://novadigital.my.id';
 const legacyPaths = [
-  '/privacy-center/',
-  '/privacy-policy/',
   '/privacy-policy/rutinara/',
   '/privacy-policy/calyra-notes/',
   '/privacy-policy/nova-numerica/',
