@@ -1,0 +1,44 @@
+---
+import Brand from './Brand.astro';
+import { navigation } from '@/config/company';
+
+const pathname = Astro.url.pathname.replace(/\/?$/, '/');
+---
+
+<header class="topbar">
+  <div class="container header-row">
+    <Brand />
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      {navigation.map(({ label, href }) => (
+        <a class:list={[href === '/contact/' && 'nav-contact']} href={href} aria-current={pathname === href ? 'page' : undefined}>
+          {label}{href === '/contact/' && <span aria-hidden="true">↗</span>}
+        </a>
+      ))}
+    </nav>
+    <details class="mobile-nav">
+      <summary><span>Menu</span><span class="menu-icon" aria-hidden="true"></span></summary>
+      <nav aria-label="Navigasi utama">
+        {navigation.map(({ label, href }) => (
+          <a href={href} aria-current={pathname === href ? 'page' : undefined}>
+            {label}<span aria-hidden="true">↗</span>
+          </a>
+        ))}
+      </nav>
+    </details>
+  </div>
+</header>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('.mobile-nav');
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu?.open) {
+      menu.open = false;
+      menu.querySelector('summary')?.focus();
+    }
+  });
+
+  window.matchMedia('(min-width: 761px)').addEventListener('change', ({ matches }) => {
+    if (matches && menu) menu.open = false;
+  });
+</script>

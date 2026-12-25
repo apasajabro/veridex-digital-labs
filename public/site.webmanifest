@@ -1,0 +1,10 @@
+{
+  "name": "PT Veridex Inovasi Digital",
+  "short_name": "Veridex",
+  "lang": "id",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#080f1d",
+  "theme_color": "#080f1d",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

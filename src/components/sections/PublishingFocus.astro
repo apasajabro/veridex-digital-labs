@@ -1,0 +1,13 @@
+---
+import { publishing } from '@/config/company';
+---
+
+<div class="focus-grid">
+  {publishing.map(({ title, description, icon }) => (
+    <article class="focus-card">
+      <span class:list={['focus-icon', icon]} aria-hidden="true"></span>
+      <h3>{title}</h3>
+      <p>{description}</p>
+    </article>
+  ))}
+</div>

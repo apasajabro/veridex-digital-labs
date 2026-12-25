@@ -1,0 +1,23 @@
+---
+import Brand from './Brand.astro';
+import { company, navigation } from '@/config/company';
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <Brand />
+        <p>{company.legalName}<br />{company.location}</p>
+      </div>
+      <nav aria-label="Navigasi footer">
+        {navigation.map(({ label, href }) => <a href={href}>{label}</a>)}
+      </nav>
+      <div>
+        <p class="footer-label">Email</p>
+        <a class="email-link" href={`mailto:${company.email}`}>{company.email}</a>
+      </div>
+    </div>
+    <p class="footer-bottom">© {new Date().getFullYear()} {company.legalName}</p>
+  </div>
+</footer>

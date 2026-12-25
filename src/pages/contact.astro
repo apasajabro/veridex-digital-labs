@@ -1,0 +1,33 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/sections/PageIntro.astro';
+import { company } from '@/config/company';
+
+const subject = encodeURIComponent('Pertanyaan penerbitan gim');
+---
+
+<BaseLayout title="Kontak" description="Hubungi PT Veridex Inovasi Digital di Bandung untuk pertanyaan penerbitan gim daring dan kerja sama.">
+  <PageIntro
+    label="Kontak"
+    title="Hubungi Veridex."
+    description="Untuk pertanyaan tentang penerbitan gim daring atau peluang kerja sama, hubungi kami lewat email atau telepon."
+  />
+
+  <section class="section" aria-labelledby="contact-title">
+    <div class="container contact-grid">
+      <div class="contact-card">
+        <h2 id="contact-title">Kontak resmi</h2>
+        <dl class="profile-data">
+          <div><dt>Email</dt><dd><a class="email-link" href={`mailto:${company.email}`}>{company.email}</a></dd></div>
+          <div><dt>Telepon</dt><dd><a href={`tel:${company.phoneLink}`}>{company.phone}</a></dd></div>
+        </dl>
+        <a class="button" href={`mailto:${company.email}?subject=${subject}`}>Tulis email <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-card location-card">
+        <span class="location-pin" aria-hidden="true"></span>
+        <h2>Domisili perusahaan</h2>
+        <p>{company.legalName}<br />{company.district}<br />{company.region}</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/sections/PageIntro.astro';
+import PublishingFocus from '@/components/sections/PublishingFocus.astro';
+import ContactBand from '@/components/sections/ContactBand.astro';
+---
+
+<BaseLayout title="Penerbitan Gim" description="Pelajari fokus Veridex pada persiapan rilis dan distribusi digital untuk perangkat lunak gim daring.">
+  <PageIntro
+    label="Penerbitan Gim"
+    title="Dari persiapan rilis hingga distribusi."
+    description="Veridex berfokus pada penerbitan gim daring dan membantu gim menjangkau pemain melalui kanal digital."
+  />
+  <section class="section" aria-labelledby="publishing-focus">
+    <div class="container">
+      <div class="section-heading">
+        <h2 id="publishing-focus">Ruang lingkup penerbitan</h2>
+      </div>
+      <PublishingFocus />
+    </div>
+  </section>
+  <ContactBand />
+</BaseLayout>
